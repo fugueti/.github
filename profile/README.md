@@ -15,7 +15,7 @@ bring everything back.
 |---|---|---|
 | [**Fugueti Launcher**](https://github.com/fugueti/launcher) | The launcher. Stable line on Android 16, nightly on Android 17. | [Latest release](https://github.com/fugueti/launcher/releases/latest) |
 | [**Fugueti Feed**](https://github.com/fugueti/feed) | Small companion app that connects the Google feed (Discover) to Fugueti. | [Latest release](https://github.com/fugueti/feed/releases/latest) |
-| [**Fugueti TV**](https://github.com/fugueti/tv) | Home screen for Android TV and Google TV: TV app grid, Google TV rows and no ads. | [Latest release](https://github.com/fugueti/tv/releases/latest) |
+| [**Fugueti TV**](https://github.com/fugueti/tv) | Home screen for Android TV and Google TV: TV app grid, Google TV rows, clock and weather layouts, and no ads. | [Latest release](https://github.com/fugueti/tv/releases/latest) |
 
 **Links:** [fugueti.app](https://fugueti.app) · [X @fuguetiapp](https://x.com/fuguetiapp) ·
 [hello@fugueti.app](mailto:hello@fugueti.app)
