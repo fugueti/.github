@@ -21,10 +21,11 @@ and weather layouts.
 | Project | What it is | Get it |
 |---|---|---|
 | [**Fugueti Launcher**](https://github.com/fugueti/launcher) | The phone launcher, based on [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) and AOSP Launcher3. Stable line on Android 16, nightly on Android 17. | [Latest release](https://github.com/fugueti/launcher/releases/latest) · Google Play: coming soon |
-| [**Fugueti Feed**](https://github.com/fugueti/feed) | Small companion app that connects the Google feed (Discover) to Fugueti Launcher. | [Latest release](https://github.com/fugueti/feed/releases/latest) |
+| [**Fugueti Feed**](https://github.com/fugueti/feed) | Small companion app that connects the Google feed (Discover) to Fugueti Launcher. | [Install guide](https://fugueti.app/feed/) · [Latest release](https://github.com/fugueti/feed/releases/latest) |
 | [**Fugueti TV**](https://github.com/fugueti/tv) | Home screen for Android TV and Google TV: TV app grid, Google TV rows, clock and weather layouts, and no ads of its own. | [Install guide](https://fugueti.app/tv/) · [Latest release](https://github.com/fugueti/tv/releases/latest) |
 
 On a TV, type **fugueti.app/tv/apk** in the Downloader app to get the latest Fugueti TV APK.
+On a phone, open **fugueti.app/feed/apk** to get the latest Fugueti Feed APK.
 
 **Links:** [fugueti.app](https://fugueti.app) · [X @fuguetiapp](https://x.com/fuguetiapp) ·
 [hello@fugueti.app](mailto:hello@fugueti.app)
